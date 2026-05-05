@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* ── Global responsive foundation ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Prevent images from overflowing containers */
+img {
+  display: block;
+}
+
+/* ── Form validation feedback ── */
+input:user-invalid,
+textarea:user-invalid {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.15);
+}
+
+input:user-valid,
+textarea:user-valid,
+select:user-valid {
+  border-color: #22c55e;
+}
+
+/* ── Hide scrollbar (horizontal tab scroll) ── */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ── Swiper pagination theme ── */
+.swiper-pagination-bullet {
+  background: #d4d4d8 !important;
+  opacity: 1 !important;
+  width: 10px !important;
+  height: 10px !important;
+  transition: all 0.3s;
+}
+.swiper-pagination-bullet-active {
+  background: #d97706 !important;
+  width: 28px !important;
+  border-radius: 999px !important;
+}
